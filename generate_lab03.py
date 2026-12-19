@@ -21,9 +21,9 @@ md("""
 # BSCS 2206L — Design, Analysis and Algorithm Technologies
 ## Laboratory Activity No. 3: Recursion Lab
 
-**Name:** ____________________  
-**Section:** __________________  
-**Date:** _____________________
+**Name:** Yhara Cole Q. Hambre  
+**Section:** 2206L  
+**Date:** 12/09/2026
 
 This notebook implements every required program, records measured call/work counts, and answers the written questions. Counts may be checked by running all cells from top to bottom.
 """)
@@ -290,6 +290,9 @@ for n in ns:
     fib(n, counter)
     counts.append(counter[0])
 
+from pathlib import Path
+
+Path("lab03").mkdir(exist_ok=True)
 chart_path = "lab03/fib_calls.png"
 plt.figure(figsize=(8, 5))
 plt.plot(ns, counts, marker="o")
